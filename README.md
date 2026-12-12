@@ -15,7 +15,7 @@ Construo e evoluo aplicações mobile com foco em **experiência do usuário, de
 
 ## Sobre
 
-Desde 2023, trabalho com desenvolvimento mobile, usando React Native e TypeScript para reconstruir e manter aplicativos, integrar serviços e melhorar os fluxos de desenvolvimento. Também tenho experiência com desenvolvimento assistido por IA, usando Claude Code e Codex, com revisão das entregas.
+Desde 2023, trabalho com desenvolvimento mobile, usando React Native e TypeScript para reconstruir e manter aplicativos, integrar serviços e melhorar os fluxos de desenvolvimento. Uso Claude Code e Codex como apoio à implementação, à pesquisa de referências e à automação de tarefas; também crio skills e agentes para análise de impacto e triagem de tickets, revisando as sugestões antes de incorporá-las.
 
 ## Foco atual
 
@@ -53,20 +53,6 @@ Desde 2023, trabalho com desenvolvimento mobile, usando React Native e TypeScrip
   <img src="https://img.shields.io/badge/Codex-000000?style=flat-square&logo=openai&logoColor=white" alt="Codex">
 </p>
 
-## Projetos
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/JanilsonJ/BlocklySQL-v2">BlocklySQL</a></strong><br>
-      Projeto educacional para aprender SQL visualmente, montando consultas com blocos. Desenvolvido com React, TypeScript e Blockly.
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/JanilsonJ/Hackadev">Hackadev</a></strong><br>
-      Projeto colaborativo de e-commerce desenvolvido durante a formação GoDev, com aplicação web e API.
-    </td>
-  </tr>
-</table>
 
 ## GitHub
 
