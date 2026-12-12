@@ -15,7 +15,7 @@ Construo e evoluo aplicações mobile com foco em **experiência do usuário, de
 
 ## Sobre
 
-Atuo há cerca de quatro anos com desenvolvimento mobile. No dia a dia, trabalho com React Native e TypeScript para reconstruir e manter aplicativos, integrar serviços e melhorar os fluxos de desenvolvimento.
+Desde 2023, trabalho com desenvolvimento mobile, usando React Native e TypeScript para reconstruir e manter aplicativos, integrar serviços e melhorar os fluxos de desenvolvimento.
 
 ## Foco atual
 
