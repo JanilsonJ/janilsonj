@@ -15,7 +15,7 @@ Construo e evoluo aplicações mobile com foco em **experiência do usuário, de
 
 ## Sobre
 
-Desde 2023, trabalho com desenvolvimento mobile, usando React Native e TypeScript para reconstruir e manter aplicativos, integrar serviços e melhorar os fluxos de desenvolvimento.
+Desde 2023, trabalho com desenvolvimento mobile, usando React Native e TypeScript para reconstruir e manter aplicativos, integrar serviços e melhorar os fluxos de desenvolvimento. Também tenho experiência com desenvolvimento assistido por IA, usando Claude Code e Codex, com revisão das entregas.
 
 ## Foco atual
 
@@ -49,6 +49,8 @@ Desde 2023, trabalho com desenvolvimento mobile, usando React Native e TypeScrip
   <img src="https://img.shields.io/badge/Fastlane-00F200?style=flat-square&logo=fastlane&logoColor=222" alt="Fastlane">
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=222" alt="Firebase">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Claude_Code-CC785C?style=flat-square&logo=claude&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/Codex-000000?style=flat-square&logo=openai&logoColor=white" alt="Codex">
 </p>
 
 ## Projetos
